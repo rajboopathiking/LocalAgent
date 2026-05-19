@@ -41,3 +41,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+# local models
+models/
+*.gguf
+*.bin
